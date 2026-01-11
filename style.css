@@ -1,0 +1,114 @@
+:root {
+  --bg-color: #1e1e2e;
+  --text-color: #f8f8f8;
+  --primary-color: #ff9800;
+  --secondary-color: #03dac6;
+  --button-bg: #333;
+  --button-hover: #555;
+  --font: "Poppins", sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: var(--bg-color);
+  color: var(--text-color);
+  font-family: var(--font);
+  margin: 0;
+}
+
+section {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+  width: 350px;
+}
+
+h1 {
+  font-size: 1.8rem;
+  color: var(--primary-color);
+}
+
+#clock {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: var(--secondary-color);
+}
+
+.progress-container {
+  width: 100%;
+  height: 8px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 5px;
+  overflow: hidden;
+  margin-top: 10px;
+}
+
+.progress-bar {
+  width: 0%;
+  height: 100%;
+  background: var(--primary-color);
+  transition: width 0.5s ease-in-out;
+}
+
+#countDown {
+  font-size: 3rem;
+  font-weight: bold;
+  color: var(--primary-color);
+  margin: 20px 0;
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  background: var(--button-bg);
+  color: var(--text-color);
+  transition: background 0.3s ease-in-out, transform 0.2s ease-in-out;
+}
+
+button:hover {
+  background: var(--button-hover);
+  transform: scale(1.05);
+}
+
+.start_btn {
+  background: var(--primary-color);
+}
+
+.reset_btn {
+  background: #e91e63;
+}
+
+.stop_btn {
+  background: #2196f3;
+}
+
+.time_btn {
+  background: var(--secondary-color);
+}
+
+.clear_btn {
+  background: #ff5722;
+}
+
+.resetValue {
+  margin-top: 15px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #03dac6;
+}
